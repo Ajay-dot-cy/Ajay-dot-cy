@@ -52,8 +52,8 @@ Your learning Git repo. (Add link)
 
 ## 📫 Connect With Me  
 - **GitHub:** https://github.com/Ajay-dot-cy  
-- **LinkedIn:** (Add your LinkedIn link)  
-- **Email:** (optional)
+- **LinkedIn:** (https://www.linkedin.com/in/ajay-kumar-391a2a218/)  
+- **Email:** (ajayk84351@gmail.com)
 
 ---
 ➡️ *More projects coming soon as I build my DevOps + AWS portfolio.*
